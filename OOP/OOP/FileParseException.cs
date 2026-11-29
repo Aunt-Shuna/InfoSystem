@@ -21,7 +21,7 @@ namespace OOP
         public FileParseException(string message, int lineNumber)
             : base(lineNumber > 0 ? $"Строка {lineNumber} : {message}" : message)
         {
-            LineNumber = lineNumber;
+            this.LineNumber = lineNumber;
         }
 
         public int LineNumber { get; }

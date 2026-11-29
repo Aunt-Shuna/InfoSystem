@@ -1,0 +1,46 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Build results
+[Bb]in/
+[Oo]bj/
+artifacts/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Unit tests and code coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage-report/
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# Profiling
+*.diagsession
+*.nettrace
+*.etl
+*.etl.zip
+
+# Generated documentation
+html/
+_site/
+api/
+
+# Build logs
+*.log
+*.binlog
+
+# Documents
+*.docx
+
+coverage.xml

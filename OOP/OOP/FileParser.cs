@@ -1,8 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-
-namespace OOP
+﻿namespace OOP
 {
+    using System;
+    using System.Collections.Generic;
     /// <summary>
     /// Статический класс для разбора строк в объекты файлов.
     /// </summary>

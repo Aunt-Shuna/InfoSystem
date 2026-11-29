@@ -1,0 +1,18 @@
+<Project>
+  <Target Name="RunTestsAfterDebugBuild"
+          AfterTargets="Build"
+          Condition="'$(Configuration)' == 'Debug'
+                     And '$(MSBuildProjectName)' == 'OOP.Tests'
+                     And '$(DesignTimeBuild)' != 'true'">
+
+    <Message Text="Running automated unit tests..."
+             Importance="high" />
+
+    <Exec Command="dotnet test &quot;$(MSBuildProjectFullPath)&quot; --configuration Debug --no-build --no-restore --verbosity minimal"
+          WorkingDirectory="$(MSBuildProjectDirectory)"
+          UseUtf8Encoding="Always"
+          StdOutEncoding="UTF-8"
+          StdErrEncoding="UTF-8" />
+
+  </Target>
+</Project>

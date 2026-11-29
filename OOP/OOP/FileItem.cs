@@ -44,9 +44,9 @@ namespace OOP
                 throw new ArgumentException("Дата создания не может быть раньше 1 января 1970 года", nameof(dateCreate));
             }
 
-            FileName = fileName;
-            DateCreate = dateCreate;
-            Size = size;
+            this.FileName = fileName;
+            this.DateCreate = dateCreate;
+            this.Size = size;
         }
 
         /// <summary>
@@ -85,7 +85,7 @@ namespace OOP
         /// <returns>Отформатированная строка.</returns>
         public override string ToString()
         {
-            return $"{TypeFile}:\nИмя файла: {FileName} \nДата создания: {DateCreate:yyyy.MM.dd} \nРазмер: {Size} " + ExtraInfo();
+            return $"{this.TypeFile}:\nИмя файла: {this.FileName} \nДата создания: {this.DateCreate:yyyy.MM.dd} \nРазмер: {this.Size} " + this.ExtraInfo();
         }
 
         /// <summary>

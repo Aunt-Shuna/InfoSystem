@@ -27,7 +27,7 @@ namespace OOP
                 throw new ArgumentException("Длительность не может быть больше 24 часов", nameof(duration));
             }
 
-            Duration = duration;
+            this.Duration = duration;
         }
 
         /// <summary>
@@ -46,7 +46,7 @@ namespace OOP
         /// <returns>Строка с длительностью.</returns>
         public override string ExtraInfo()
         {
-            return $"\nДлительность: {Duration:hh\\:mm}\n";
+            return $"\nДлительность: {this.Duration:hh\\:mm}\n";
         }
 
         /// <summary>
@@ -55,7 +55,7 @@ namespace OOP
         /// <returns>Строка формата "Медиа файл: "имя", дата, размер, длительность".</returns>
         public override string Serialize()
         {
-            return $"Медиа файл: \"{FileName}\", {DateCreate:yyyy.MM.dd}, {Size}, {(int)Duration.TotalHours}:{Duration.Minutes:D2}";
+            return $"Медиа файл: \"{this.FileName}\", {this.DateCreate:yyyy.MM.dd}, {this.Size}, {(int)this.Duration.TotalHours}:{this.Duration.Minutes:D2}";
         }
     }
 }

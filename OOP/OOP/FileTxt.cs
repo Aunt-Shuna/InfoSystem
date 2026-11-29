@@ -1,7 +1,6 @@
-﻿using System;
-
-namespace OOP
+﻿namespace OOP
 {
+    using System;
     /// <summary>
     /// Представляет текстовый файл.
     /// </summary>
@@ -38,7 +37,7 @@ namespace OOP
         /// <returns>Строка формата "Текстовый файл: "имя", дата, размер".</returns>
         public override string Serialize()
         {
-            return $"Текстовый файл: \"{FileName}\", {DateCreate:yyyy.MM.dd}, {Size}";
+            return $"Текстовый файл: \"{this.FileName}\", {this.DateCreate:yyyy.MM.dd}, {this.Size}";
         }
     }
 }

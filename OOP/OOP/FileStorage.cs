@@ -1,9 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.IO;
-
-namespace OOP
+﻿namespace OOP
 {
+    using System;
+    using System.Collections.Generic;
+    using System.IO;
     /// <summary>
     /// Статический класс для сохранения и загрузки списка файлов в текстовый файл.
     /// </summary>

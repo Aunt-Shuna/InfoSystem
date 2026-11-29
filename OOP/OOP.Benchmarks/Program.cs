@@ -1,10 +1,7 @@
-﻿using System;
-using BenchmarkDotNet.Attributes;
-using BenchmarkDotNet.Running;
-using OOP;
-
-namespace OOP.Benchmarks
+﻿namespace OOP.Benchmarks
 {
+    using System;
+    using BenchmarkDotNet.Running;
     public static class Program
     {
         public static void Main(string[] args)
